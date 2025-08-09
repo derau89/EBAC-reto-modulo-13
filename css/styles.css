@@ -1,0 +1,149 @@
+body {
+    margin: 0;
+    background-color: black;
+}
+
+header {
+    background-image:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(../imgs/1418679-new-racetrack-wallpaper-1920x1200.jpg);
+    background-position-y:90%;
+    background-repeat: no-repeat;
+    height: 300px;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+header h1 {
+    color: rgb(213, 0, 0);
+    font-size: 60px;
+}
+
+h2 {
+    color: rgb(106, 104, 104);
+    font-size: 30px;
+}
+
+.banner {
+    background-image: url(../imgs/5f4e3d71f783c52c782242c7-ferrari-ccl-gamma-fxx-k-engine-focus-2.avif);
+    width: 100%;
+    padding: 150px 0;
+    text-align: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #ffffff;
+    background-position-y:35%;
+}
+
+
+.stock {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    justify-items: center;
+    max-width: 1000px;
+    margin: auto;
+    padding: 100px 0 100px 0;
+    gap: 20px;
+}
+
+.product-card {
+  width: 250px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.product-card:hover {
+  transform: scale(1.05);
+}
+
+.product-card__img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.product-card__title {
+  font-size: 18px;
+  margin: 10px 0 5px;
+}
+
+.product-card__price {
+  color: green;
+  font-weight: bold;
+}
+
+.product-card__btn {
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.product-card__btn:hover {
+  background-color: #45a049;
+}
+
+
+footer {
+    height: 230px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url(../imgs/184002-race-track-wallpaper-top-free-race-track-background.jpg);
+    background-position-y: 60%;
+    background-size: cover;
+}
+
+
+
+.li__icon {
+    display: flex;
+    align-items: flex-start;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    gap: 16px; 
+}
+
+
+
+
+@media (max-width: 720px) {
+   
+    header {
+        height: 200px;
+    }
+   
+    header h1 {
+    
+    font-size: 40px;
+}
+
+    h2 {
+
+     font-size: 20px;   
+    }
+
+    .banner {
+       background-position-y: 40%;
+       padding: 50px 0;
+    }
+
+    .stock {
+        width: 100%;
+    }
+
+    li {
+    font-size: 0.8rem;
+    }
+
+    
+    
+
+    }
